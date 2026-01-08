@@ -1,0 +1,2 @@
+# Files.mde
+Automation projects
